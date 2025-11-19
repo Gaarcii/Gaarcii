@@ -12,8 +12,8 @@ Me muevo principalmente en el entorno de servidor y bases de datos:
 
 | Categoría | Tecnologías |
 | :--- | :--- |
-| **Lenguajes** | Java, PHP, SQL |
-| **Frameworks** | Spring Boot, Laravel (o Symfony, pon lo que uses) |
+| **Lenguajes** | Java, JavaScript, SQL |
+| **Frameworks** | Spring Boot, |
 | **Bases de Datos** | MySQL, PostgreSQL |
 | **Herramientas** | Git, Docker, Postman |
 
@@ -31,7 +31,6 @@ Me muevo principalmente en el entorno de servidor y bases de datos:
 
 Si buscas un perfil junior con ganas de aprender y aportar desde el primer día:
 
-* 💼 [LinkedIn](https://linkedin.com/in/tu-usuario) (¡Pon el enlace real!)
-* 📧 [tu-email@ejemplo.com](mailto:tu-email@ejemplo.com)
+* 💼 [LinkedIn](https://www.linkedin.com/in/david-garc%C3%ADa-torres-ba68b6239/)
+* 📧 [davidgarcitorres@gmail.com](mailto:davidgarcitorres@gmail.com)
 
-![Estadísticas de Gaarcii](https://github-readme-stats.vercel.app/api?username=Gaarcii&show_icons=true&theme=radical&hide=stars)
